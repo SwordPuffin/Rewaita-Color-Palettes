@@ -1,0 +1,71 @@
+:root {
+  --window-bg-color: #141414;
+  --window-fg-color: #c9c9c9;
+
+  --view-bg-color: #141414;
+  --view-fg-color: #c9c9c9;
+
+  --success-color: #587744;
+  --success-bg-color: #587744;
+  --success-fg-color: #ffffff;
+
+  --warning-color: #d08949;
+  --warning-bg-color: #d08949;
+  --warning-fg-color: #000000;
+
+  --destructive-color: #b34538;
+  --destructive-bg-color: #b34538;
+  --destructive-fg-color: #ffffff;
+
+  --error-color: #b34538;
+  --error-bg-color: #b34538;
+  --error-fg-color: #ffffff;
+
+  --headerbar-bg-color: #121212;
+  --headerbar-backdrop-color: var(--headerbar-bg-color);
+  --headerbar-fg-color: #c9c9c9;
+
+  --popover-bg-color: #141414;
+  --popover-fg-color: #c9c9c9;
+
+  --dialog-bg-color: #141414;
+  --dialog-fg-color: #c9c9c9;
+
+  --card-bg-color: #272727;
+  --card-fg-color: #c9c9c9;
+
+  --sidebar-bg-color: #121212;
+  --sidebar-fg-color: #c9c9c9;
+  --sidebar-backdrop-color: var(--sidebar-bg-color);
+  --sidebar-border-color: #141414;
+
+  --secondary-sidebar-bg-color: var(--sidebar-bg-color);
+  --secondary-sidebar-fg-color: var(--sidebar-fg-color);
+  --secondary-sidebar-backdrop-color: var(--sidebar-backdrop-color);
+  --secondary-sidebar-border-color: var(--sidebar-border-color);
+
+  --blue-1: #5389c5;
+  --blue-2: #206ec5;
+  --green-1: #42824a;
+  --yellow-1: #c75a22;
+  --red-1: #b33323;
+  --purple-1: #e795a5;
+  --purple-2: #864651;
+  --orange-1: #bd4622;
+  --brown-1: #bb8f81;
+  --light-1: #ffffff;
+  --light-5: #a1a1a1;
+  --dark-1: #7e7e7e;
+
+  --active-toggle-bg-color: var(--window-fg-color);
+  --active-toggle-fg-color: var(--window-bg-color);
+}
+
+toast {
+  background-color: var(--window-bg-color);
+  color: var(--window-fg-color);
+}
+
+.inline {
+  background-color: rgba(0, 0, 0, 0);
+}
